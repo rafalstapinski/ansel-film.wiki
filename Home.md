@@ -8,5 +8,6 @@ This is the official home for all things Ansel-related. Below, you'll fine a lis
 * Download and Installation
 * Getting started with Ansel
 * Activating your license
-* Submit feature idea/request
-* Submit issue/bug report
+* Get help, ask a question, or start a discussion
+* Submit a feature request
+* Submit a bug report
