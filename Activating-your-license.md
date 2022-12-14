@@ -1,0 +1,3 @@
+To activate your license, open Preferences. On macOS you can do this by pressing `Cmd+J` or opening `Ansel>Preferences` in your menu bar. Input the email associated with your license purchase and press `Verify`. A purchase of the Ansel license allows you to have Ansel on up to three (3) machines. Once you've verified your copy of Ansel, you can use and keep it forever. Updates and patches are also included with your license for the duration of one year, after which you can refresh your license for a reduced price.
+
+You'll have to reverify your copy of Ansel every time you update, as well.
