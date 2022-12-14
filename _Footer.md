@@ -1,3 +1,3 @@
-&copy; 2022 Rafal Stapinski
+<p align="center">&copy; 2022 Rafal Stapinski</p>
 
-Made with 🍕 in Brooklyn
+<p align="center">Made with 🍕 in Brooklyn</p>
