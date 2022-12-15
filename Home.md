@@ -7,7 +7,7 @@ This is the official home for all things Ansel-related.
 
 ## Helpful Links
 
-* Download and Installation
+* [Download and Installation](https://github.com/rafalstapinski/ansel-film/wiki/Download)
 * [Getting started with Ansel](https://github.com/rafalstapinski/ansel-film/wiki/Getting-Started)
 * [Activating your license](https://github.com/rafalstapinski/ansel-film/wiki/Activating-your-license)
 * [Get help, ask a question, or start a discussion](https://github.com/rafalstapinski/ansel-film/discussions)
