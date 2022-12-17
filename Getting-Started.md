@@ -52,6 +52,8 @@ Let's dive into processing first, which is the step that creates a color-correct
 
 Within the processing pane, you can color correct negatives, and rotate & crop your images. 
 
+### **On negative color inversion**
+
 To color correct a negative scan, first select the Film Base by clicking the eyedropper tool. Ansel uses the film base information to create a best effort color rendition of your negative. You can tweak the strength of the Cyan, Magenta, and Yellow casts on your negative to fine tune the color rendition.
 
 ![Screenshot 2022-12-14 at 12 39 37 AM](https://user-images.githubusercontent.com/4674164/207704254-db419f9c-3b9b-4ba8-860c-44d800c4121f.png)
