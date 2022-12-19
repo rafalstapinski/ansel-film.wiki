@@ -1,13 +1,18 @@
 ### Latest Version
 
-#### 0.1.2 - Pre Release
+#### 0.1.3 - Pre Release
 
-* [macOS](https://github.com/rafalstapinski/ansel-film/releases/download/0.1.2/Ansel.dmg) (Intel and Apple Silicon)
+* [macOS](https://github.com/rafalstapinski/ansel-film/releases/download/0.1.3/Ansel.dmg) (Intel and Apple Silicon)
 * Windows (Coming soon)
 
 ***
 
 ### Older versions
+
+#### 0.1.2 - Pre Release
+
+* [macOS](https://github.com/rafalstapinski/ansel-film/releases/download/0.1.2/Ansel.dmg) (Intel and Apple Silicon)
+* Windows (Coming soon)
 
 #### 0.1.1 - Pre Release
 
