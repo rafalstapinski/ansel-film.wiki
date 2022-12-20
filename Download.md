@@ -3,7 +3,7 @@
 #### 0.1.3 - Pre Release
 
 * [macOS](https://github.com/rafalstapinski/ansel-film/releases/download/0.1.3/Ansel.dmg) (Intel and Apple Silicon)
-* Windows (Coming soon)
+* [Windows](https://github.com/rafalstapinski/ansel-film/releases/download/0.1.3/Ansel.exe) (Experimental)
 
 ***
 
