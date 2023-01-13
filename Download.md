@@ -1,9 +1,9 @@
 ### Latest Version
 
 #### 0.3.0 - Pre Release
-* [macOS Apple Silicon](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel_Apple_Silicon.dmg)
-* [macOS Universal](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel_Universal.dmg)
-* [Windows](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel.exe.zip)
+* [macOS Apple Silicon](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel_Apple_Silicon.dmg) (macOS 13.0+)
+* [macOS Universal](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel_Universal.dmg) (macOS 11.0+)
+* [Windows](https://github.com/rafalstapinski/ansel-film/releases/download/0.3.0/Ansel.exe.zip) (Windows 10+)
 
 ***
 
