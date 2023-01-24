@@ -40,9 +40,10 @@ Once you're happy with your selection (or leave them blank to add later), click 
 
 From the gallery pane, you can view all of your images. Navigating the explorer view to the left allows you to select specific folders and all its contents (including any images found in subfolders). You can also edit a folder's or image's metadata on the panel to the right. Editing the metadata of a folder also applies to all the subfolders and images within a folder.
 
-From here, you can also `Process`, `Edit`, `Enhance`, and `Export` your images.
+From here, you can also Process (HotKey: `P`), Edit (HotKey `E`), Enhance (HotKey `X`), and Export your images.
  
-![Screenshot 2022-12-14 at 12 39 23 AM](https://user-images.githubusercontent.com/4674164/207703122-cafcd5c4-ef8b-4917-9d5c-6e5aaab67e37.png)
+![organize](https://user-images.githubusercontent.com/4674164/214212030-e152eab7-c735-48e3-84d2-c2c6a6bb9b5e.jpg)
+
 
 ***
 
@@ -50,15 +51,14 @@ From here, you can also `Process`, `Edit`, `Enhance`, and `Export` your images.
 
 Let's dive into processing first, which is the step that creates a color-corrected, flat, raw-like version which you can edit later on as you would in other image editing software that you're used to. To get to the processing page, select an image and hit your `P` key on your keyboard, click the `Process` button in the gallery, or select the second "flask" icon on the navigation bar all the way on the right of your window.
 
-Within the processing pane, you can color correct negatives, and rotate & crop your images. 
+Within the processing pane, you can color correct negatives, flip, rotate, and crop your images. 
 
 ### **On negative color inversion**
 
-To color correct a negative scan, first select the Film Base by clicking the eyedropper tool. Ansel uses the film base information to create a best effort color rendition of your negative. You can tweak the strength of the Cyan, Magenta, and Yellow casts on your negative to fine tune the color rendition.
+If you're processing a negative, you can fine tune the color rendition of the conversion by tweaking the color casts. When you `Copy Recipe` in the gallery pane, it is these color tweaks that you are also copying over which are very useful when batch processing images from the same film stock and scan run.
 
-![Screenshot 2022-12-14 at 12 39 37 AM](https://user-images.githubusercontent.com/4674164/207704254-db419f9c-3b9b-4ba8-860c-44d800c4121f.png)
+![convert](https://user-images.githubusercontent.com/4674164/214212129-4e2dda20-0973-4bbb-8ba1-4c54aaf59d3b.png)
 
-![Screenshot 2022-12-14 at 12 40 30 AM](https://user-images.githubusercontent.com/4674164/207704356-cb3eedcd-f31b-40e1-8647-2dbef0df57c8.png)
 
 ***
 
@@ -66,7 +66,7 @@ To color correct a negative scan, first select the Film Base by clicking the eye
 
 Once you've satisfied with your processed image, you can edit the exposure, brightness, contrast, saturation, color grading, and more. To get to the editing screen, hit the `E` key on your keyboard, or select the third "sliders" icon on the nav bar all the way on the right of your window.
 
-![Screenshot 2022-12-14 at 12 42 05 AM](https://user-images.githubusercontent.com/4674164/207704611-5512f71e-362a-4500-b611-4baebd306a91.png)
+![edit](https://user-images.githubusercontent.com/4674164/214212341-db39c792-b54a-40bb-a9dc-6063a32df53c.png)
 
 ***
 
@@ -74,7 +74,4 @@ Once you've satisfied with your processed image, you can edit the exposure, brig
 
 The Enhance pane allows you to prep your image for export. To open the Enhance pane, hit the `X` button on your keyboard, or click on the fourth "sparkles" icon on the nav bar all the way on the right of your window. Right now, this includes dust & scratch removal and sharpening. To remove dust, select the `View Mask` option. You can then `Draw` or `Erase` the inpainting mask, and modify the brush size to target large scratches or fine dust. Once you're satisfied, you can disable the `View Mask` option, and you'll notice that the dust and scratches have been removed from your image. If you ever need to adjust the inpainting mask, just repeat the process.
 
-![Screenshot 2022-12-14 at 12 42 46 AM](https://user-images.githubusercontent.com/4674164/207705080-ee078a94-3a2f-4e71-9145-60b6a0acf629.png)
-
-![Screenshot 2022-12-14 at 12 43 25 AM](https://user-images.githubusercontent.com/4674164/207705139-95c82194-30fb-4821-8e8c-37cb56f550f6.png)
-
+![enhance](https://user-images.githubusercontent.com/4674164/214212365-3317c4ff-e64e-45ff-8ea4-cce2176da9c3.png)
