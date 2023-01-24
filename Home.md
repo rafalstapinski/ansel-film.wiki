@@ -58,3 +58,5 @@ This is the official home for all things Ansel-related.
   * Use Ansel as an end-to-end tool to drive your flatbed scanner or DSLR and import and categorize your scans directly
 
 Don't see something? Submit a [feature request](https://github.com/rafalstapinski/ansel-film/issues/new?assignees=&labels=&template=feature_request.md&title=)!
+
+If you have any questions or just want to say hi - shoot us a note at `hi@ansel.film`! 
