@@ -1,9 +1,9 @@
 ### Latest Version
 
 #### 1.0.0
-* [macOS 13.0+ Apple Silicon](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/macos-arm/Ansel.dmg')
-* [macOS 10.14+ Universal](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/macos-universal/Ansel.dmg)
-* [Windows 10 and 11](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/windows/Ansel.exe)
+* [macOS Apple Silicon](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/macos-arm/Ansel.dmg') (macOS 13.0+)
+* [macOS Universal](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/macos-universal/Ansel.dmg) (macOS 11+)
+* [Windows](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel/builds/1.0.0/windows/Ansel.exe) (Windows 10 and 11)
 
 ***
 
