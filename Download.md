@@ -1,6 +1,6 @@
 ### Latest Version
 
-#### 1.1.1
+#### 1.1.2
 * [macOS Apple Silicon](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel%2Fbuilds%2Flatest%2FAnsel%20(Apple%20Silicon).dmg) (macOS 13.0+)
 * [macOS Universal](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel%2Fbuilds%2Flatest%2FAnsel%20(Universal).dmg) (macOS 11+)
 * [Windows](https://raf.nyc3.cdn.digitaloceanspaces.com/ansel%2Fbuilds%2Flatest%2FAnsel.exe) (Windows 10 and 11)
