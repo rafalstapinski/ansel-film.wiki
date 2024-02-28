@@ -15,7 +15,7 @@ This is the official home for all things Ansel-related.
 * [Submit a bug report](https://github.com/rafalstapinski/ansel-film/issues/new?assignees=&labels=&template=bug_report.md&title=)
 
 ## Contact
-If you have any questions or just want to say hi - shoot us a note at `hi@ansel.film`! 
+If you have any questions or just want to say hi - shoot over a note at `stapinskirafal@gmail.com`! 
 
 
 ## Ansel Features
